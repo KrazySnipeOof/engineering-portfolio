@@ -1,10 +1,13 @@
 // Project list for the portfolio. Edit by hand; `node scripts/sync.mjs` refreshes
 // language / last-push / stars for the public repos from the GitHub API.
 // status: "public" links the repo; "private" shows the card without a code link.
+// `projects` are software. `hardware` builds use the same fields plus optional
+// `image` (path or URL) and `link` (write-up / video); `repo` is optional.
 window.PORTFOLIO = {
   "owner": "KrazySnipeOof",
   "name": "Kenny",
   "tagline": "Quant research, AI agents, and data science for agriculture",
+  "hardware": [],
   "projects": [
     {
       "repo": "AgentOS",
