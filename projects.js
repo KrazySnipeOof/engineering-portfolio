@@ -6,7 +6,7 @@
 window.PORTFOLIO = {
   "owner": "KrazySnipeOof",
   "name": "Kenny",
-  "tagline": "Quant research, AI agents, and data science for agriculture",
+  "tagline": "Quantitative research, AI agents, and data science for agriculture",
   "hardware": [],
   "projects": [
     {
@@ -28,8 +28,8 @@ window.PORTFOLIO = {
     },
     {
       "repo": "quant-crypto-firm",
-      "title": "Quant Crypto Firm",
-      "category": "Quant & trading",
+      "title": "Quantitative Crypto Firm",
+      "category": "Quantitative trading",
       "status": "private",
       "featured": true,
       "language": "Python",
@@ -45,7 +45,7 @@ window.PORTFOLIO = {
     {
       "repo": "AI-memes-strat",
       "title": "Memecoin NERV",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "featured": true,
       "language": "Python",
@@ -166,7 +166,7 @@ window.PORTFOLIO = {
     {
       "repo": "Perplexity_computer_crypto",
       "title": "Autonomous SMC Scalping System",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "language": "Python",
       "pushed": "2026-04-22",
@@ -181,7 +181,7 @@ window.PORTFOLIO = {
     {
       "repo": "Crypto-Strategy-tester",
       "title": "Crypto Strategy Monte Carlo",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "language": "Jupyter Notebook",
       "pushed": "2025-12-20",
@@ -196,7 +196,7 @@ window.PORTFOLIO = {
     {
       "repo": "Crypto-Strategy-Tester-v2",
       "title": "Crypto Strategy Tester v2",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "language": "HTML",
       "pushed": "2026-06-19",
@@ -209,7 +209,7 @@ window.PORTFOLIO = {
     {
       "repo": "Quantconnect-strategies",
       "title": "QuantConnect Strategies",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "language": "Python",
       "pushed": "2026-04-26",
@@ -223,7 +223,7 @@ window.PORTFOLIO = {
     {
       "repo": "MEXC-data",
       "title": "MEXC Memecoin Data",
-      "category": "Quant & trading",
+      "category": "Quantitative trading",
       "status": "public",
       "language": "Python",
       "pushed": "2026-06-21",
@@ -263,7 +263,7 @@ window.PORTFOLIO = {
     },
     {
       "repo": "krazy-quant-learn",
-      "title": "Quant Learning Platform",
+      "title": "Quantitative Learning Platform",
       "category": "Apps",
       "status": "private",
       "language": "Python",
@@ -271,7 +271,7 @@ window.PORTFOLIO = {
       "summary": "Self-hosted learning platform covering the math, statistics, coding and finance curriculum for quantitative development.",
       "tags": [
         "education",
-        "quant"
+        "quantitative"
       ]
     },
     {

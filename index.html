@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Engineering Portfolio</title>
-<meta name="description" content="Engineering portfolio: software and hardware projects — quant research, AI agents, data science and builds.">
+<meta name="description" content="Engineering portfolio: software and hardware projects — quantitative research, AI agents, data science and builds.">
 <style>
 :root{--bg:#05060a;--line:#171a21;--line2:#242836;--fg:#dde0e7;--dim:#9198a6;--mute:#5f6674;--acc:#f2a65a;--acc2:#ffd29a;--core:#8b5cf6;--core2:#ec4899;--cyan:#22d3ee;--ok:#5fe0a0;--mono:ui-monospace,"JetBrains Mono","Cascadia Mono",Consolas,"SF Mono",monospace}
 *{box-sizing:border-box}
@@ -78,6 +78,11 @@ h2{margin:48px 0 16px;font-size:10px;font-weight:500;letter-spacing:.32em;color:
 .hwviz path.flow.b{animation-duration:4.4s;animation-delay:-1.3s}.hwviz path.flow.c{animation-duration:5.1s;animation-delay:-2.6s}
 .hwviz circle{fill:#07080c;stroke:rgba(34,211,238,.6);stroke-width:1.5}
 .hwviz rect{fill:#0b0e14;stroke:rgba(34,211,238,.5);stroke-width:1.5}
+.hwviz path.part{stroke:rgba(34,211,238,.75);stroke-width:2;stroke-linejoin:round}
+.hwviz polygon{fill:rgba(34,211,238,.06);stroke:rgba(34,211,238,.85);stroke-width:2;stroke-linejoin:round;animation:amp 2.4s ease-in-out infinite}
+@keyframes amp{50%{fill:rgba(34,211,238,.18);filter:drop-shadow(0 0 6px rgba(34,211,238,.7))}}
+.hwviz text{fill:rgba(34,211,238,.8);font:600 11px var(--mono);letter-spacing:.05em}
+.hwviz text.sg{font-size:15px;fill:#e6fbff}
 @keyframes current{to{stroke-dashoffset:-234}}
 /* filters + grid */
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:22px 0 16px}
@@ -149,14 +154,22 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:v
     <span class="n" id="nsw">0</span>
     <span class="lab">01 · Software</span>
     <h3>Software</h3>
-    <p>Quant research, AI agents and tools, data science, apps.</p>
+    <p>Quantitative research, AI agents and tools, data science, apps.</p>
   </button>
   <button class="door hw" data-g="hardware">
-    <svg class="viz hwviz" viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path d="M0 40 H120 L150 70 H260 L290 40 H400"/><path class="flow" d="M0 40 H120 L150 70 H260 L290 40 H400"/>
-      <path d="M0 120 H80 L110 150 H230 V100 H330 L360 130 H400"/><path class="flow b" d="M0 120 H80 L110 150 H230 V100 H330 L360 130 H400"/>
-      <path d="M40 220 V180 H180 L200 160 H300 V220"/><path class="flow c" d="M40 220 V180 H180 L200 160 H300 V220"/>
-      <rect x="236" y="84" width="58" height="34" rx="4"/><circle cx="120" cy="40" r="5"/><circle cx="290" cy="40" r="5"/><circle cx="110" cy="150" r="5"/><circle cx="200" cy="160" r="5"/><circle cx="360" cy="130" r="5"/>
+    <!-- inverting op-amp: Vin → R1 → (−), Rf feedback, (+) to ground, output → load RL -->
+    <svg class="viz hwviz" viewBox="0 0 560 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path d="M40 64 H80"/><path class="part" d="M80 64 L85 55 L95 73 L105 55 L115 73 L125 55 L135 73 L140 64"/><path d="M140 64 H250"/>
+      <path d="M200 64 V24 H260"/><path class="part" d="M260 24 L265 15 L275 33 L285 15 L295 33 L305 15 L315 33 L320 24"/><path d="M320 24 H390 V84"/>
+      <path d="M250 104 H230 V140 M216 140 H244 M221 147 H239 M226 154 H234"/>
+      <path d="M326 84 H470 V104"/><path class="part" d="M470 104 L479 109 L461 119 L479 129 L461 139 L479 149 L470 154"/><path d="M470 154 V170 M456 170 H484 M461 177 H479 M466 184 H474"/>
+      <path class="flow" d="M40 64 H80 L85 55 L95 73 L105 55 L115 73 L125 55 L135 73 L140 64 H250"/>
+      <path class="flow b" d="M200 64 V24 H260 L265 15 L275 33 L285 15 L295 33 L305 15 L315 33 L320 24 H390 V84"/>
+      <path class="flow c" d="M326 84 H470 V104 L479 109 L461 119 L479 129 L461 139 L479 149 L470 154 V170"/>
+      <polygon points="250,40 250,128 326,84"/>
+      <text class="sg" x="256" y="70">−</text><text class="sg" x="255" y="109">+</text>
+      <text x="100" y="46">R1</text><text x="326" y="18">Rf</text><text x="488" y="133">RL</text><text x="6" y="68">Vin</text><text x="402" y="78">Vout</text>
+      <circle cx="40" cy="64" r="4.5"/><circle cx="200" cy="64" r="3.5"/><circle cx="390" cy="84" r="3.5"/>
     </svg>
     <span class="n" id="nhw">0</span>
     <span class="lab">02 · Hardware</span>
@@ -188,7 +201,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:v
 const P = window.PORTFOLIO, RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SW = P.projects.map(p => ({ ...p, group: 'software' })), HW = (P.hardware || []).map(p => ({ ...p, group: 'hardware' }));
 const LANG = {Python:'#3572A5',TypeScript:'#3178c6',JavaScript:'#f1e05a',HTML:'#e34c26',Dart:'#00B4AB','Jupyter Notebook':'#DA5B0B','C++':'#f34b7d',C:'#555555'};
-const CAT = {'AI agents':'#8b5cf6','Quant & trading':'#f2a65a','Data science':'#5fe0a0','AI tools':'#ec4899','Apps':'#60a5fa'};
+const CAT = {'AI agents':'#8b5cf6','Quantitative trading':'#f2a65a','Data science':'#5fe0a0','AI tools':'#ec4899','Apps':'#60a5fa'};
 const HWC = ['#22d3ee','#a3e635','#f472b6','#facc15'];
 const catColor = (p, i) => p.group === 'hardware' ? HWC[i % HWC.length] : (CAT[p.category] || '#f2a65a');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
