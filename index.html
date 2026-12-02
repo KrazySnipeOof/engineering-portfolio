@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Engineering Portfolio</title>
+<meta name="description" content="Engineering portfolio: quant research, AI agents, data science and apps.">
+<style>
+:root{--bg:#06070a;--line:#171a21;--line2:#232733;--fg:#d9dce2;--dim:#8e95a3;--mute:#5f6674;--acc:#f2a65a;--acc2:#ffd29a;--core:#8b5cf6;--core2:#ec4899;--ok:#5fe0a0;--mono:ui-monospace,"JetBrains Mono","Cascadia Mono",Consolas,"SF Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.6 var(--mono);letter-spacing:.01em}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+ radial-gradient(ellipse 60% 40% at 50% 0%,rgba(139,92,246,.12),transparent 70%),
+ linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px) 0 0/100% 40px,
+ linear-gradient(90deg,rgba(255,255,255,.014) 1px,transparent 1px) 0 0/40px 100%}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:0 24px 64px}
+a{color:var(--acc2)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.id{display:flex;gap:12px;align-items:center}
+.ic{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--core),var(--core2));box-shadow:0 4px 18px rgba(139,92,246,.4);display:grid;place-items:center;color:#fff;font-weight:700}
+.id b{display:block;color:#fff;font-size:14px;letter-spacing:.08em}.id small{font-size:9px;letter-spacing:.3em;color:var(--mute);text-transform:uppercase}
+header nav a{color:var(--dim);text-decoration:none;font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-left:20px}header nav a:hover{color:#fff}
+.hero{padding:56px 0 36px}
+.hero h1{margin:0;font-size:clamp(22px,4vw,34px);font-weight:500;letter-spacing:.32em;color:#f3f4f7;text-shadow:0 0 22px rgba(242,166,90,.25);text-transform:uppercase}
+.hero p{max-width:720px;color:var(--dim);font-size:14px;margin:14px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:26px;font-size:10px;letter-spacing:.24em;color:var(--mute);text-transform:uppercase}.stats b{display:block;font-size:24px;font-weight:300;color:#fff;letter-spacing:.04em}
+h2{margin:40px 0 14px;font-size:10px;font-weight:500;letter-spacing:.32em;color:var(--dim);text-transform:uppercase;display:flex;align-items:center;gap:12px}h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.os{border:1px solid var(--line2);border-radius:12px;padding:22px;background:linear-gradient(180deg,rgba(139,92,246,.06),rgba(255,255,255,.01))}
+.os p{margin:0 0 16px;color:var(--fg);max-width:820px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.flow div{border:1px solid var(--line2);border-radius:8px;padding:12px;background:rgba(0,0,0,.25)}
+.flow b{display:block;color:var(--acc);font-size:10px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:4px}.flow span{color:var(--dim);font-size:12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px}
+.chip{border:1px solid var(--line2);background:transparent;color:var(--dim);font:inherit;font-size:11px;letter-spacing:.08em;padding:6px 12px;border-radius:999px;cursor:pointer}
+.chip:hover{color:#fff;border-color:var(--mute)}.chip.on{color:#111;background:var(--acc);border-color:var(--acc)}
+.bar input{margin-left:auto;min-width:200px;background:rgba(255,255,255,.03);border:1px solid var(--line2);color:var(--fg);font:inherit;padding:7px 12px;border-radius:8px;outline:none}.bar input:focus{border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{border:1px solid var(--line2);border-radius:12px;padding:18px;background:linear-gradient(180deg,#0e1016,#090a0e);display:flex;flex-direction:column;gap:10px;transition:.15s}
+.card:hover{border-color:#3a3f4d;transform:translateY(-2px)}
+.card.feat{border-color:rgba(242,166,90,.35)}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.card h3{margin:0;font-size:14px;color:#fff;font-weight:600;letter-spacing:.02em}
+.cat{font-size:9px;letter-spacing:.22em;color:var(--mute);text-transform:uppercase;white-space:nowrap}
+.card p{margin:0;color:var(--dim);font-size:12.5px;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:10.5px;color:var(--acc2);border:1px solid rgba(242,166,90,.25);border-radius:5px;padding:1px 7px}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px}
+.meta a{color:var(--acc);text-decoration:none;letter-spacing:.12em;text-transform:uppercase;font-size:10px}.meta a:hover{color:#fff}
+.lock{letter-spacing:.12em;text-transform:uppercase;font-size:10px}
+.lang::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c,#888);margin-right:6px}
+.empty{color:var(--mute);padding:30px 0}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--mute);font-size:10.5px;letter-spacing:.1em;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:640px){header nav{display:none}.bar input{margin-left:0;width:100%}}
+</style></head>
+<body><div class="wrap">
+<header>
+  <div class="id"><div class="ic">◆</div><div><b id="who">ENGINEERING PORTFOLIO</b><small>public view of S.E.E.L.E</small></div></div>
+  <nav><a href="#system">System</a><a href="#projects">Projects</a><a id="ghlink" href="#">GitHub</a></nav>
+</header>
+
+<section class="hero">
+  <h1>Engineering Portfolio</h1>
+  <p id="tagline"></p>
+  <div class="stats" id="stats"></div>
+</section>
+
+<h2 id="system">The system behind it</h2>
+<div class="os">
+  <p><b>S.E.E.L.E</b> (AgentOS) is the private workspace these projects are built and run from: an Obsidian vault shared by three AI agents, a knowledge graph of everything in it, and a dashboard that starts, watches and backs up each project. This page is its public face.</p>
+  <div class="flow">
+    <div><b>Agents</b><span>Claude Code, Hermes and OpenClaw work from one vault and pass tickets to each other.</span></div>
+    <div><b>Skills</b><span>Shared SKILL.md playbooks: nightly backtests, research, reports, vault upkeep.</span></div>
+    <div><b>Runs → lessons</b><span>Every run writes a note; a review loop reads them and rewrites the skills.</span></div>
+    <div><b>Knowledge graph</b><span>Graphify maps notes, code and links so agents query instead of grep.</span></div>
+    <div><b>Dashboard</b><span>Local web console: launch projects, uptime, usage, forward-test results.</span></div>
+  </div>
+</div>
+
+<h2 id="projects">Projects</h2>
+<div class="bar" id="bar"></div>
+<div class="grid" id="grid"></div>
+
+<footer><span id="foot"></span><span>Private projects: code available on request.</span></footer>
+</div>
+
+<script src="projects.js"></script>
+<script>
+const P = window.PORTFOLIO, LANG = {Python:'#3572A5',TypeScript:'#3178c6',JavaScript:'#f1e05a',HTML:'#e34c26',Dart:'#00B4AB','Jupyter Notebook':'#DA5B0B','C++':'#f34b7d'};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const gh = 'https://github.com/' + P.owner;
+document.getElementById('ghlink').href = gh;
+document.getElementById('tagline').textContent = P.tagline + '.';
+document.getElementById('foot').textContent = '© ' + new Date().getFullYear() + ' ' + (P.name || P.owner) + ' · ' + P.owner;
+const cats = ['All', ...new Set(P.projects.map(p => p.category))];
+const pub = P.projects.filter(p => p.status === 'public').length;
+document.getElementById('stats').innerHTML =
+  `<div><b>${P.projects.length}</b>projects</div><div><b>${pub}</b>open source</div><div><b>${cats.length - 1}</b>areas</div><div><b>${new Set(P.projects.map(p => p.language).filter(Boolean)).size}</b>languages</div>`;
+let cat = 'All', q = '';
+const bar = document.getElementById('bar');
+bar.innerHTML = cats.map(c => `<button class="chip${c === 'All' ? ' on' : ''}" data-c="${esc(c)}">${esc(c)}</button>`).join('') + '<input id="q" placeholder="Search projects, tags…">';
+bar.onclick = e => { const b = e.target.closest('.chip'); if (!b) return; cat = b.dataset.c; bar.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b)); render(); };
+document.getElementById('q').oninput = e => { q = e.target.value.toLowerCase(); render(); };
+function render() {
+  const list = P.projects
+    .filter(p => cat === 'All' || p.category === cat)
+    .filter(p => !q || [p.title, p.summary, p.category, p.language, ...(p.tags || [])].join(' ').toLowerCase().includes(q))
+    .sort((a, b) => (b.featured | 0) - (a.featured | 0) || String(b.pushed).localeCompare(String(a.pushed)));
+  document.getElementById('grid').innerHTML = list.length ? list.map(p => `
+    <article class="card${p.featured ? ' feat' : ''}">
+      <div class="top"><h3>${esc(p.title)}</h3><span class="cat">${esc(p.category)}</span></div>
+      <p>${esc(p.summary)}</p>
+      <div class="tags">${(p.tags || []).map(t => `<span>${esc(t)}</span>`).join('')}</div>
+      <div class="meta">
+        <span>${p.language ? `<span class="lang" style="--c:${LANG[p.language] || '#888'}">${esc(p.language)}</span> · ` : ''}${p.pushed ? 'updated ' + esc(p.pushed) : ''}${p.stars ? ' · ★ ' + p.stars : ''}</span>
+        ${p.status === 'public' ? `<a href="${gh}/${encodeURIComponent(p.repo)}" target="_blank" rel="noopener">Code →</a>` : '<span class="lock">Private</span>'}
+      </div>
+    </article>`).join('') : '<div class="empty">No projects match.</div>';
+}
+render();
+</script>
+</body></html>
