@@ -3,11 +3,13 @@
 // status: "public" links the repo; "private" shows the card without a code link.
 // `projects` are software. `hardware` builds use the same fields plus optional
 // `image` (path or URL) and `link` (write-up / video); `repo` is optional.
+// `prints` (3D prints) use the same fields as `hardware`.
 window.PORTFOLIO = {
   "owner": "KrazySnipeOof",
   "name": "Kenny",
   "tagline": "Quantitative research, AI agents, and data science for agriculture",
   "hardware": [],
+  "prints": [],
   "projects": [
     {
       "repo": "AgentOS",
